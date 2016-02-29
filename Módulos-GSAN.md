@@ -14,7 +14,7 @@ Conjunto de atividades e procedimentos que visam à cobrança socialmente justa 
 
 Conjunto de atividades e procedimentos que visam ao recebimento dos débitos dos clientes, abrangendo controle de documentos não entregues, identificação de clientes responsáveis pelo pagamento, definição de ações de cobrança, parcelamentos de débitos, transferências de débitos, cobrança administrativa e judicial e quitação antecipada de financiamentos.
 
-##** Arrecadação**
+##**Arrecadação**
 
 Conjunto de atividades e procedimentos que visam ao recebimento e devoluções decorrentes das atividades comerciais processadas, permitindo sua contabilização e a comparação entre os valores informados pelos arrecadadores e os valores processados.
 Atendimento ao Público
