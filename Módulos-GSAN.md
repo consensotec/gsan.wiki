@@ -22,6 +22,7 @@ Conjunto de atividades e procedimentos que permitem o registro, acompanhamento e
 
 ## **Gerencial**
 Conjuntos de atividades e procedimentos que permitem a consulta analítica das informações existentes no GSAN. Essas consultas podem ser feitas através de relatórios gerenciais utilizando a tecnologia de BI (Business Intelligence), denominada OLAP (On Line Analytical Processing), onde o relatório é visualizado de forma analítica ou sintética.
+
 Além disso, a Consenso mantém uma versão que possui integração com o Pentaho CE, através de uma base OLAP modelada sobre o banco colunar HP Vertica. Essa integração conta ainda com o plugin Saiku, que tornou sua interface flexível e a modelagem de dados intuitiva e adaptável. Dessa forma, os dados comerciais mantidos pelo sistema GSAN são extraídos através da ferramenta PDI (Pentaho Data Integration) e transformados em informações para tomadas de decisão. Através da integração, o usuário visualiza essas informações mediante estruturas de cubos de dados, com suas variadas dimensões e medidas.
 
 Para saber mais sobre o GSAN e a Consenso acesse nosso site
