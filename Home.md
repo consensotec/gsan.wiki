@@ -1,1 +1,1 @@
-Welcome to the gsan wiki!
+![Bem vindo ao GSAN](http://www.consensotec.com.br/images/SoftwareLivre.png)
