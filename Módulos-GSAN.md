@@ -1,4 +1,3 @@
-### **Módulos do GSAN**
 ## **Cadastro**
 
 Conjunto de atividades e procedimentos que visam manter atualizados os dados que permitem o conhecimento e a abordagem dos clientes, controlando e atualizando informações para o planejamento das companhias e a comercialização dos serviços.
