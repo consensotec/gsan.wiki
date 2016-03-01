@@ -18,10 +18,10 @@ O GSAN (Sistema Integrado de Gestão de Serviços de Saneamento) é um sistema d
 
 * [Instalação do PostgreSQL](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
 * [Instalação do JBoss](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-JBoss)
-* Instalação do Redmine
-* Instalação do GitLab
-* Instalação do Jenkins
-* Instalação do SonarQube
+* [Instalação do Redmine](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-Redmine)
+* [Instalação do GitLab](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-Redmine)
+* [Instalação do Jenkins](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-Jenkins)
+* [Instalação do SonarQube](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-Sonar)
 
 ### **Processos de Desenvolvimento**
 
