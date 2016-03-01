@@ -16,8 +16,8 @@ O GSAN (Sistema Integrado de Gestão de Serviços de Saneamento) é um sistema d
 
 ### **Ambiente de Desenvolvimento**
 
-* Instalação do PostgreSQL
-* Instalação do JBoss
+* [Instalação do PostgreSQL](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
+* [Instalação do JBoss](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-JBoss)
 * Instalação do Redmine
 * Instalação do GitLab
 * Instalação do Jenkins
