@@ -30,3 +30,18 @@ O GSAN (Sistema Integrado de Gestão de Serviços de Saneamento) é um sistema d
 ### **Instruções de Instalação do GSAN**
 
 * [Instalação do GSAN](https://github.com/consensotec/gsan/wiki/Instala%C3%A7%C3%A3o-do-GSAN)
+
+
+### **Outros Repositórios**
+
+* [Atualização Cadastral](https://github.com/consensotec/atualizacao-cadastral)
+
+* [Gerencial Pentaho ](https://github.com/consensotec/gerencial_pentaho)
+
+* [Gsanas](https://github.com/consensotec/gsanas)
+
+* [Gsaneos](https://github.com/consensotec/gsaneos)
+
+* [Impressão Simultânea](https://github.com/consensotec/impressao-simultanea)
+
+* [Processos Negócio](https://github.com/consensotec/processosNegocio)
